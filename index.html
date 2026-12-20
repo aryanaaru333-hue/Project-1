@@ -1,45 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BrewHouse</title>
     <script src="https://kit.fontawesome.com/99827349d4.js" crossorigin="anonymous"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
 
 </head>
+
 <body>
-    <header
->
+    <header>
         <nav>
             <!-- Website Logo -->
-             <img src="/assets/images/logo_BrewHouse.png" alt="" class="logo">
+            <a class="nav-brand" href="index.html" aria-label="BrewHouse home">
+                <img src="/assets/images/logo_BrewHouse.png" alt="BrewHouse" class="logo">
+            </a>
 
-             <!-- Hamburger Menu Button -->
-              <button class="menu-toggle" aria-label="Toggle Navigation">
+            <!-- Hamburger Menu Button -->
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
                 <i class="fa-solid fa-bars"></i>
-              </button>
-            <ul>
-
-                <li><a href="#">Home</a></li>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="menu.html">Menu</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-                
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <!-- cart button -->
-            <button class="cart-btn">Cart(0)</button>
+            <button class="cart-btn nav-cart" type="button" aria-label="Shopping cart, 0 items">
+                <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                <span class="cart-label">Cart</span>
+                <span class="cart-count">0</span>
+            </button>
         </nav>
     </header>
 
     <!-- Hero Section -->
 
     <section class="hero">
-        
+
         <h4>GOOD COFFEE • GOOD MOOD</h4>
 
         <h1>Coffee Makes Life Better</h1>
@@ -53,9 +60,9 @@
 
         <div class="hero-buttons">
 
-        <!-- Explore menu button -->
-        <a href="menu.html" class="menu-btn">Explore Menu &rarr;</a>
-        <a href="#why-choose" class="why-btn">Why Choose US</a>
+            <!-- Explore menu button -->
+            <a href="menu.html" class="menu-btn">Explore Menu &rarr;</a>
+            <a href="#why-choose" class="why-btn">Why Choose US</a>
 
         </div>
 
@@ -64,172 +71,361 @@
 
     <!-- Why Choose BrewHouse Section -->
 
-<section class="why-choose" id="why-choose">
+    <section class="why-choose" id="why-choose">
 
-    <div class="why-layout">
+        <div class="why-layout">
 
-        <div class="why-heading">
-            <h2>Why Choose BrewHouse?</h2>
+            <div class="why-heading">
+                <h2>Why Choose BrewHouse?</h2>
 
-            <p>
-                At BrewHouse, we bring together freshly brewed coffee,
-                delicious desserts, and a cozy atmosphere. Every little
-                detail is thoughtfully crafted to make your moments
-                more special and every visit worth remembering.
-            </p>
-        </div>
-
-        <div class="why-content">
-
-            <!-- Café Interior Image -->
-            <div class="why-image-left">
-                <img src="/assets/images/brewhouse_cafe.jpeg"
-                     alt="BrewHouse Cafe Interior">
+                <p>
+                    At BrewHouse, we bring together freshly brewed coffee,
+                    delicious desserts, and a cozy atmosphere. Every little
+                    detail is thoughtfully crafted to make your moments
+                    more special and every visit worth remembering.
+                </p>
             </div>
 
-            
-            <div class="feature-container">
+            <div class="why-content">
 
-                <!-- Feature 1 -->
-                <div class="feature-card">
-                    <i class="fa-solid fa-award"></i>
-                    <h3>Quality You Can Taste</h3>
-
-                    <p>
-                        Carefully selected ingredients and attention
-                        to every little detail make every sip and
-                        bite special.
-                    </p>
+                <!-- Café Interior Image -->
+                <div class="why-image-left">
+                    <img src="/assets/images/brewhouse_cafe.jpeg" alt="BrewHouse Cafe Interior">
                 </div>
 
-                <!-- Feature 2 -->
-                <div class="feature-card">
-                    <i class="fa-solid fa-couch"></i>
-                    <h3>A Place to Feel Good</h3>
 
-                    <p>
-                        A warm, cozy atmosphere where you can relax,
-                        connect with friends, and enjoy your moments.
-                    </p>
+                <div class="feature-container">
+
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>Quality You Can Taste</h3>
+
+                        <p>
+                            Carefully selected ingredients and attention
+                            to every little detail make every sip and
+                            bite special.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                        <i class="fa-solid fa-couch"></i>
+                        <h3>A Place to Feel Good</h3>
+
+                        <p>
+                            A warm, cozy atmosphere where you can relax,
+                            connect with friends, and enjoy your moments.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Coffee Image -->
+                <div class="why-image-right">
+                    <img src="/assets/images/brewed_coffee.jpeg" alt="Freshly Brewed Coffee">
                 </div>
 
             </div>
 
-            <!-- Coffee Image -->
-            <div class="why-image-right">
-                <img src="/assets/images/brewed_coffee.jpeg"
-                     alt="Freshly Brewed Coffee">
+        </div>
+    </section>
+
+    <!-- About Our Story Section -->
+
+    <section class="about-story" id="about">
+
+
+        <div class="about-image">
+            <img src="/assets/images/about_cafe_image.jpeg" alt="BrewHouse Cafe Interior">
+        </div>
+
+        <div class="about-content">
+            <h4>Our Story</h4>
+
+            <h2>A Little Story Behind Every Sip</h2>
+
+            <p>Brewhouse is more than just a cafe. It is a place where freshly brewed coffee,
+                delicious desserts, and beautiful moments come tohgether. We believe every cup and
+                every bite deserves to be special</p>
+        </div>
+    </section>
+
+    <!-- Moments Worth Sharing Section -->
+
+    <section class="moments-section">
+
+        <!-- section heading -->
+        <div class="moments-heading">
+            <h4>MAKE YOURSELF AT HOME</h4>
+            <h2>Moments Worth Sharing</h2>
+            <p>From catching up with friends to enjoying a little me-time, every moment feels
+                special at BrewHouse.</p>
+        </div>
+
+        <!-- Moment images -->
+        <div class="moments-gallery">
+            <div class="moment-large">
+                <img src="/assets/images/friends_group.jpeg" alt="Friends enjoying time together">
             </div>
 
+            <!-- Two small images -->
+            <div class="moments-small">
+
+                <div class="moment-card">
+                    <img src="/assets/images/moment_reading.jpeg" alt="Enjoying a peaceful moment">
+                </div>
+
+                <!-- Celebration image -->
+                <div class="moment-card">
+                    <img src="/assets/images/celebration_.jpeg" alt="Friends celebrating together">
+                </div>
+            </div>
         </div>
 
-    </div>
-</section>
-
-<!-- About Our Story Section -->
-
-<section class="about-story">
-
-    
-     <div class="about-image">
-        <img src="/assets/images/about_cafe_image.jpeg" alt="BrewHouse Cafe Interior">
-     </div>
-
-     <div class="about-content">
-        <h4>Our Story</h4>
-
-        <h2>A Little Story Behind Every Sip</h2>
-
-        <p>Brewhouse is more than just a cafe. It is a place where freshly brewed coffee,
-            delicious desserts, and beautiful moments come tohgether. We believe every cup and 
-         every bite deserves to be special</p>
-     </div>
-</section>
-
-<!-- Moments Worth Sharing Section -->
-
-<section class="moments-section">
-
-    <!-- section heading -->
-    <div class="moments-heading">
-        <h4>MAKE YOURSELF AT HOME</h4>
-        <H2>Moments Worth Sharing</H2>
-        <p>From catching up with friends to enjoying a little me-time, every moment feels
-            special at BrewHouse.</p>
-    </div>
-
-    <!-- Moment images -->
-    <div class="moments-gallery">
-        <div class="moment-large">
-        <img src="/assets/images/friends_group.jpeg" alt="Friends enjoying time together">
-        </div>
-
-     <!-- Two small images -->
-      <div class="moments-small">
-
-        <div class="moment-card">
-            <img src="/assets/images/moment_reading.jpeg" alt="Enjoying a peaceful moment">
-        </div>
-
-        <!-- Celebration image -->
-         <div class="moment-card">
-            <img src="/assets/images/celebration_.jpeg" alt="Friends celebrating together">
-         </div>
-      </div>
-    <div>
-
-</section>
+    </section>
 
 
-<!-- Popular Picks Section -->
+    <!-- Popular Picks Section -->
 
     <section class="popular-picks">
 
-    <div class="popular-heading">
-        <h5>OUR SIGNATURE MENU</h5>
-        <h1>Crafted to Perfection</h1>
-        <div class="divider"><span></span><i>&#10086;</i><span></span></div>
-            <a href="menu.html" class="view-link">VIEW FULL MENU &rarr;</a></div>
-    </div>
-
-    <div class="popular-container">
-
-        <!-- Popular Coffee 1 -->
-        <div class="popular-card">
-            <img src="/assets/images/cappuccino.jpeg" alt="Cappuccino">
-            <h3>Cappuccino</h3>
-            <p>Rich espresso with smooth steamed milk.</p>
-            <h4>₹150</h4>
+        <div class="popular-heading">
+            <h5>OUR SIGNATURE MENU</h5>
+            <h1>Crafted to Perfection</h1>
+            <div class="divider"><span></span><i>&#10086;</i><span></span></div>
+            <a href="menu.html" class="view-link">VIEW FULL MENU &rarr;</a>
         </div>
 
-        <!-- Popular Coffee 2 -->
-        <div class="popular-card">
-            <img src="/assets/images/iced_latte.jpeg" alt="Iced Latte">
-            <h3>Iced Latte</h3>
-            <p>Chilled coffee with creamy milk.</p>
-            <h4>₹170</h4>
+        <div class="popular-container">
+
+            <!-- Popular Coffee 1 -->
+            <div class="popular-card">
+                <img src="/assets/images/cappuccino.jpeg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Rich espresso with smooth steamed milk.</p>
+                <h4>₹150</h4>
+            </div>
+
+            <!-- Popular Coffee 2 -->
+            <div class="popular-card">
+                <img src="/assets/images/iced_latte.jpeg" alt="Iced Latte">
+                <h3>Iced Latte</h3>
+                <p>Chilled coffee with creamy milk.</p>
+                <h4>₹170</h4>
+            </div>
+
+            <!-- Popular Dessert 1 -->
+            <div class="popular-card">
+                <img src="/assets/images/chocolate_brownie.jpeg" alt="Chocolate Brownie">
+                <h3>Chocolate Brownie</h3>
+                <p>Rich and fudgy chocolate treat.</p>
+                <h4>₹100</h4>
+            </div>
+
+            <!-- Popular Dessert 2 -->
+            <div class="popular-card">
+                <img src="/assets/images/blueberry_chessecake.jpeg" alt="Blueberry Cheesecake">
+                <h3>Cheesecake</h3>
+                <p>Creamy cheesecake with a buttery base.</p>
+                <h4>₹160</h4>
+            </div>
+
         </div>
 
-        <!-- Popular Dessert 1 -->
-        <div class="popular-card">
-            <img src="/assets/images/chocolate_brownie.jpeg" alt="Chocolate Brownie">
-            <h3>Chocolate Brownie</h3>
-            <p>Rich and fudgy chocolate treat.</p>
-            <h4>₹100</h4>
+    </section>
+
+    <!-- Customer review section -->
+
+    <section class="customer-reviews">
+        <!-- Section Content -->
+        <div class="review-layout">
+
+            <div class="review-intro">
+                <h4>WHAT PEOPLE SAY</h4>
+
+                <h2>Loved by Our Customers</h2>
+
+                <p>
+                    Every visit brings a new story.
+                    Here's what our customers say about BrewHouse.
+                </p>
+
+                <img src="/assets/images/brewhouse_cafe.jpeg" alt="BrewHouse Cafe">
+            </div>
+
+            <!-- Customer Review -->
+            <div class="review-content" aria-label="Customer reviews">
+                <div class="review-card-top">
+                    <span class="review-eyebrow">A NOTE FROM OUR GUESTS</span>
+                    <span class="review-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                </div>
+
+                <!-- <span class="quote-mark" aria-hidden="true"></span> -->
+                <p class="review-text" aria-live="polite">
+                    A lovely place to slow down, with beautifully made coffee and desserts
+                    that make every visit feel special.
+                </p>
+                <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+
+                <div class="review-card-bottom">
+                    <div class="review-author">
+                        <span class="review-avatar" aria-hidden="true">G</span>
+                        <div>
+                            <h4 class="review-name">A Happy Customer</h4>
+                            <span class="review-caption">BrewHouse guest</span>
+                        </div>
+                    </div>
+
+                    <div class="review-navigation">
+                        <span class="review-count" aria-live="polite"><span class="review-current">01</span> <span>/ 03</span></span>
+                        <div class="review-dots" role="group" aria-label="Choose a customer review">
+                            <button class="active" type="button" aria-label="Show review 1" aria-pressed="true"></button>
+                            <button type="button" aria-label="Show review 2" aria-pressed="false"></button>
+                            <button type="button" aria-label="Show review 3" aria-pressed="false"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact-section" id="contact">
+        <div class="contact-heading">
+            <h4>GET IN TOUCH</h4>
+            <h2>We'd Love to Hear From You</h2>
+            <p>Have a question, a special request or just want to say hello? Send us a message.</p>
         </div>
 
-        <!-- Popular Dessert 2 -->
-        <div class="popular-card">
-            <img src="/assets/images/blueberry_chessecake.jpeg" alt="Blueberry Cheesecake">
-            <h3>Cheesecake</h3>
-            <p>Creamy cheesecake with a buttery base.</p>
-            <h4>₹160</h4>
+        <div class="contact-layout">
+            <div class="contact-details">
+                <div class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Visit Us</h3>
+                        <p>BrewHouse Cafe, Nagpur</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3>Call Us</h3>
+                        <a href="tel:+918459937926">+91 84599 37926</a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h3>Email Us</h3>
+                        <a href="mailto:aryandongre03@gmail.com">aryandongre03@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>Mon - Sun: 8:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input id="contact-name" name="name" type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-phone">Phone Number</label>
+                        <input id="contact-phone" name="phone" type="tel" placeholder="Enter phone number">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input id="contact-email" name="email" type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="How can we help you?"
+                        required></textarea>
+                </div>
+
+                <button class="contact-submit" type="submit">Send Message <i
+                        class="fa-solid fa-arrow-right"></i></button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+        <div class="footer-newsletter">
+            <div>
+                <span>STAY CLOSE TO BREWHOUSE</span>
+                <h2>Good coffee. Fresh updates.</h2>
+            </div>
+            <form class="newsletter-form">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input id="newsletter-email" type="email" name="email" placeholder="Enter your email address" required>
+                <button type="submit" aria-label="Subscribe to newsletter">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
         </div>
 
-    </div>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="/assets/images/logo_BrewHouse.png" alt="BrewHouse">
+                <p>Thoughtfully brewed coffee, comforting desserts and warm moments—served every day with care.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
 
-</section>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
 
-<script src="/js/script.js"></script>
+            <div class="footer-contact">
+                <h3>Visit Us</h3>
+                <a href="#"><i class="fa-solid fa-location-dot"></i><span>BrewHouse Cafe<br>Nagpur</span></a>
+                <a href="tel:+918459937926"><i class="fa-solid fa-phone"></i><span>+91 84599 37926</span></a>
+                <a href="mailto:aryandongre03@gmail.com"><i
+                        class="fa-solid fa-envelope"></i><span>aryandongre03@gmail.com</span></a>
+            </div>
+
+            <div class="footer-hours">
+                <h3>Opening Hours</h3>
+                <p><span>Monday - Friday</span><strong>8:00 AM - 10:00 PM</strong></p>
+                <p><span>Saturday - Sunday</span><strong>9:00 AM - 11:00 PM</strong></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 BrewHouse. All rights reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | BrewHouse</title>
+    <script src="https://kit.fontawesome.com/99827349d4.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="nav-brand" href="index.html" aria-label="BrewHouse home">
+                <img src="/assets/images/logo_BrewHouse.png" alt="BrewHouse" class="logo">
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="cart-btn nav-cart" type="button" aria-label="Shopping cart, 0 items">
+                <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                <span class="cart-label">Cart</span>
+                <span class="cart-count">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+        <div class="cart-heading">
+            <div>
+                <span>YOUR SELECTION</span>
+                <h1>Shopping Cart</h1>
+            </div>
+            <div class="cart-progress" aria-label="Checkout progress">
+                <span class="active">Cart</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Checkout</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Confirmation</span>
+            </div>
+        </div>
+
+        <div class="cart-layout">
+            <section class="cart-items" aria-label="Cart items"></section>
+
+            <aside class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-row">
+                    <span>Items</span>
+                    <strong class="cart-summary-count">0 items</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong class="cart-subtotal">₹0</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <strong class="delivery-value">Complimentary</strong>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <strong class="cart-total">₹0</strong>
+                </div>
+                <button class="checkout-btn" type="button">Proceed to Checkout</button>
+                <div class="cart-trust">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Secure checkout</span>
+                </div>
+                <a class="continue-shopping" href="menu.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Continue Shopping
+                </a>
+            </aside>
+        </div>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

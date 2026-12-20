@@ -1,270 +1,365 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Menu | BrewHouse</title>
     <script src="https://kit.fontawesome.com/99827349d4.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
     <header>
->
         <nav>
-            <!-- Website Logo -->
-             <img src="/assets/images/logo_BrewHouse.png" alt="" class="logo">
-            <ul>
-
+            <a class="nav-brand" href="index.html" aria-label="BrewHouse home">
+                <img src="/assets/images/logo_BrewHouse.png" alt="BrewHouse" class="logo">
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="menu.html">Menu</a></li>
+                <li><a href="menu.html" aria-current="page">Menu</a></li>
                 <li><a href="index.html#about">About</a></li>
                 <li><a href="index.html#contact">Contact</a></li>
-                
             </ul>
-
-            <!-- cart button -->
-            <button class="cart-btn">Cart(0)</button>
+            <button class="cart-btn nav-cart" type="button" aria-label="Shopping cart, 0 items">
+                <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                <span class="cart-label">Cart</span>
+                <span class="cart-count">0</span>
+            </button>
         </nav>
     </header>
 
     <!-- Menu Page Content -->
 
-   <section class="menu-section">
-        <h2>Our Menu</h2>
-        <p>Pick a category and add your favourites</p>
+    <section class="menu-section">
+        <div class="menu-heading">
+            <h4>BREWHOUSE FAVORITES</h4>
+            <h2>Explore Our Menu</h2>
+            <p>Freshly brewed coffee, comforting desserts and perfect combos.</p>
+        </div>
+
+        <div class="menu-tabs" aria-label="Menu categories">
+            <button class="menu-tab active" type="button" data-filter="all">All</button>
+            <button class="menu-tab" type="button" data-filter="coffee">Coffee</button>
+            <button class="menu-tab" type="button" data-filter="dessert">Desserts</button>
+            <button class="menu-tab" type="button" data-filter="combo">Combos</button>
+        </div>
 
         <!-- Coffe Collection -->
-         <div class="coffee-collection">
+        <div class="coffee-collection">
             <h3>Coffee Collection</h3>
 
-            
+
             <div class="coffee-container">
 
-                 <!-- coffee card 1 -->
+                <!-- coffee card 1 -->
 
-                <div class="coffee-card">
-                    <img src="" alt="Espresso Coffee">
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/brewed_coffee.jpeg" alt="Espresso Coffee">
 
                     <div class="coffee-info">
                         <h4>Espresso</h4>
                         <p>Rich and Bold coffee with a smooth finish.</p>
                         <h5>₹120</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Espresso" data-price="120">Add to
+                            Cart</button>
                     </div>
                 </div>
-            
 
-             <!-- coffee card 2 -->
-                
-                <div class="coffee-card">
-                    <img src="" alt="Cappuccino">
+
+                <!-- coffee card 2 -->
+
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/cappuccino.jpeg" alt="Cappuccino">
 
                     <div class="coffee-info">
                         <h4>Cappuccino</h4>
                         <p>Smooth espresso with steamed milk and creamy foam.</p>
                         <h5>₹150</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Cappuccino" data-price="150">Add to
+                            Cart</button>
                     </div>
                 </div>
-            
 
-             <!-- coffee card 3 -->
-                
-                <div class="coffee-card">
-                    <img src="" alt="Iced Latte">
+
+                <!-- coffee card 3 -->
+
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/iced_latte.jpeg" alt="Iced Latte">
 
                     <div class="coffee-info">
                         <h4>Iced Latte</h4>
                         <p>Chilled espresso blended with cold milk.</p>
                         <h5>₹170</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Iced Latte" data-price="170">Add to
+                            Cart</button>
                     </div>
                 </div>
 
-                 <!-- coffee card 4 -->
-                
-                <div class="coffee-card">
-                    <img src="" alt="Caramel Macchiato">
+                <!-- coffee card 4 -->
+
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/cappuccino.jpeg" alt="Caramel Macchiato">
 
                     <div class="coffee-info">
                         <h4>Caramel Macchiato</h4>
                         <p>Rich espresso with milk and caramel flavour.</p>
                         <h5>₹190</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Caramel Macchiato" data-price="190">Add to
+                            Cart</button>
                     </div>
                 </div>
-            
-            
 
-             <!-- coffee card 5 -->
-                
-                <div class="coffee-card">
-                    <img src="" alt="Mocha">
+
+
+                <!-- coffee card 5 -->
+
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/brewed_coffee.jpeg" alt="Mocha">
 
                     <div class="coffee-info">
                         <h4>Mocha</h4>
                         <p>A delicious blend of cooffee and chocolate.</p>
                         <h5>₹180</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Mocha" data-price="180">Add to
+                            Cart</button>
                     </div>
                 </div>
-            
 
-             <!-- coffee card 6 -->
-                
-                <div class="coffee-card">
-                    <img src="" alt="Americano">
+
+                <!-- coffee card 6 -->
+
+                <div class="coffee-card" data-category="coffee">
+                    <img src="/assets/images/brewed_coffee.jpeg" alt="Americano">
 
                     <div class="coffee-info">
                         <h4>Americano</h4>
                         <p>Classic espresso diluted with hot water.</p>
                         <h5>₹130</h5>
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Americano" data-price="130">Add to
+                            Cart</button>
                     </div>
                 </div>
             </div>
-         </div> 
+        </div>
 
-         <!-- Dessert Collection-->
-         <div class="dessert-collection">
+        <!-- Dessert Collection-->
+        <div class="dessert-collection">
             <h3>Dessert Collection</h3>
 
-            
-             <div class="dessert-container">
+
+            <div class="dessert-container">
 
                 <!-- Dessert Card 1 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Chocolate Brownie">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/chocolate_brownie.jpeg" alt="Chocolate Brownie">
 
                     <div class="dessert-info">
                         <h4>Chocolate Brownie</h4>
                         <p>Rich and fudgy chocolate brownie loaded with delicious chocolate flavour.</p>
                         <h5>₹100</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Chocolate Brownie" data-price="100">Add to
+                            Cart</button>
                     </div>
                 </div>
 
                 <!-- Dessert Card 2 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Chocolate Cookie">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/chocolate_brownie.jpeg" alt="Chocolate Cookie">
 
                     <div class="dessert-info">
                         <h4>Chocolate Cookie</h4>
                         <p>Crispy chocolate chip cookies with a soft, chewy center.</p>
                         <h5>₹80</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Chocolate Cookie" data-price="80">Add to
+                            Cart</button>
                     </div>
                 </div>
 
                 <!-- Dessert Card 3 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Blueberry Cheesecake">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/blueberry_chessecake.jpeg" alt="Blueberry Cheesecake">
 
                     <div class="dessert-info">
                         <h4>Blueberry Cheesecake</h4>
                         <p>Creamy baked cheesecake on a buttery biscuit base.</p>
-                        <h5>₹60</h5>
+                        <h5>₹160</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Blueberry Cheesecake" data-price="160">Add
+                            to Cart</button>
                     </div>
                 </div>
 
                 <!-- Dessert Card 4 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Chocolate Croissant">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/chocolate_brownie.jpeg" alt="Chocolate Croissant">
 
                     <div class="dessert-info">
                         <h4>Chocolate Croissant</h4>
                         <p>Flaky, buttery croissant filled with rich melted chocolate.</p>
                         <h5>₹130</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Chocolate Croissant" data-price="130">Add
+                            to Cart</button>
                     </div>
                 </div>
 
                 <!-- Dessert Card 5 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Tiramisu">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/blueberry_chessecake.jpeg" alt="Tiramisu">
 
                     <div class="dessert-info">
                         <h4>Tiramisu</h4>
                         <p>Classic Italian dessert with creamy layers and coffee flavour.</p>
                         <h5>₹180</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Tiramisu" data-price="180">Add to
+                            Cart</button>
                     </div>
                 </div>
 
                 <!-- Dessert Card 6 -->
 
-                <div class="dessert-card">
-                    <img src="" alt="Red Velvet Cake">
+                <div class="dessert-card" data-category="dessert">
+                    <img src="/assets/images/chocolate_brownie.jpeg" alt="Red Velvet Cake">
 
                     <div class="dessert-info">
                         <h4>Red Velvet Cake</h4>
                         <p>Soft red velvet cake with smooth cream cheese frosting.</p>
                         <h5>₹170</h5>
 
-                        <button class="cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Red Velvet Cake" data-price="170">Add to
+                            Cart</button>
                     </div>
                 </div>
 
 
-             </div>
-         </div>
+            </div>
+        </div>
 
-         <!-- Special Combos -->
+        <!-- Special Combos -->
 
-         <div class="special-combos">
+        <div class="special-combos">
             <h3>Special Combos</h3>
             <div class="combo-container">
-                
-                <!-- Combo card 1 -->
-                 <div class="combo-card">
-                    <img src="" alt="Capuccino and Brownie">
-                    <div class="combo-info">
-                        <h4>Capuccino + Chocolate Brownie</h4>
-                        <p>A perfct coffee and chocolate treat.</p>
-                        <h5><del>₹250</del>₹199</h5>
-                        <button class="add-cart-btn">Add to Cart</button>
-                    </div>
-                 </div>
 
-                  <!-- Combo card 2 -->
-                 <div class="combo-card">
-                    <img src="" alt="Iced Latte and Cookie">
+                <!-- Combo card 1 -->
+                <div class="combo-card" data-category="combo">
+                    <img src="/assets/images/cappuccino.jpeg" alt="Cappuccino and Brownie">
+                    <div class="combo-info">
+                        <h4>Cappuccino + Chocolate Brownie</h4>
+                        <p>A perfect coffee and chocolate treat.</p>
+                        <h5><del>₹250</del>₹199</h5>
+                        <button class="add-cart-btn" type="button" data-name="Cappuccino + Brownie" data-price="199">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Combo card 2 -->
+                <div class="combo-card" data-category="combo">
+                    <img src="/assets/images/iced_latte.jpeg" alt="Iced Latte and Cookie">
                     <div class="combo-info">
                         <h4>Iced Latte + Chocolate Cookie</h4>
                         <p>A refreshing drink with a sweet crunch.</p>
                         <h5><del>₹250</del>₹199</h5>
-                        <button class="add-cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Iced Latte + Cookie" data-price="199">Add
+                            to Cart</button>
                     </div>
-                 </div>
+                </div>
 
-                  <!-- Combo card 3 -->
-                 <div class="combo-card">
-                    <img src="" alt="Mocha and Cheeseqqcake">
+                <!-- Combo card 3 -->
+                <div class="combo-card" data-category="combo">
+                    <img src="/assets/images/blueberry_chessecake.jpeg" alt="Mocha and Cheesecake">
                     <div class="combo-info">
                         <h4>Mocha + Cheesecake</h4>
                         <p>Rich mocha paired with creamy cheesecake.</p>
                         <h5><del>₹340</del>₹279</h5>
-                        <button class="add-cart-btn">Add to Cart</button>
+                        <button class="add-cart-btn" type="button" data-name="Mocha + Cheesecake" data-price="279">Add
+                            to Cart</button>
                     </div>
-                 </div>
+                </div>
 
             </div>
         </div>
 
     </section>
 
+    <!-- Footer -->
+
+    <footer class="site-footer">
+        <div class="footer-newsletter">
+            <div>
+                <span>STAY CLOSE TO BREWHOUSE</span>
+                <h2>Good coffee. Fresh updates.</h2>
+            </div>
+            <form class="newsletter-form">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input id="newsletter-email" type="email" name="email" placeholder="Enter your email address" required>
+                <button type="submit" aria-label="Subscribe to newsletter">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="/assets/images/logo_BrewHouse.png" alt="BrewHouse">
+                <p>Thoughtfully brewed coffee, comforting desserts and warm moments—served every day with care.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Visit Us</h3>
+                <a href="#"><i class="fa-solid fa-location-dot"></i><span>BrewHouse Cafe<br>Nagpur</span></a>
+                <a href="tel:+918459937926"><i class="fa-solid fa-phone"></i><span>+91 84599 37926</span></a>
+                <a href="mailto:aryandongre03@gmail.com"><i
+                        class="fa-solid fa-envelope"></i><span>aryandongre03@gmail.com</span></a>
+            </div>
+
+            <div class="footer-hours">
+                <h3>Opening Hours</h3>
+                <p><span>Monday - Friday</span><strong>8:00 AM - 10:00 PM</strong></p>
+                <p><span>Saturday - Sunday</span><strong>9:00 AM - 11:00 PM</strong></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 BrewHouse. All rights reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
 </body>
-</html>
-</body>
+
 </html>
